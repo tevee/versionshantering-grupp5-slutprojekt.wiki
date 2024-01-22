@@ -1,5 +1,5 @@
 # Overview
-The API Module handles GET, POST, DELETE requests with REST API [Realtime Database](https://firebase.google.com/docs/database/rest/start).
+The API Module handles GET, POST, DELETE and PUT requests with REST API [Realtime Database](https://firebase.google.com/docs/database/rest/start).
 
 # Exported Functions
 
@@ -16,8 +16,49 @@ The API Module handles GET, POST, DELETE requests with REST API [Realtime Databa
 
 ```Javascript
 getUserData('users', '-NoDS0Ko_n6UyoWVUYLt')
-.then(data => //do something with data)
-.catch(error => //do something with error)
+.then(data => console.log(data)) // console logs data
+.catch(error => console.log(error)) // console logs error
+
+```
+
+***
+
+### async function postUserData(type, postObj)
+**Purpose**: Post object to Realtime Database via URL.
+
+**Parameters**:
+ - `type`: The directory where the key lies in.
+ - `postObj` : An object with properties.
+
+**Return**: Promise of the fetched object. Contains a generated unique key as a value of the fetched objects property name.
+
+**Call example:**
+
+```Javascript
+postUserData('users', {username: 'potato', password: 'salad'})
+.then(data => console.log(data)) // console logs data, data has property name and a generated unique key as value.
+.catch(error => console.log(error)) // console logs error
+
+```
+
+***
+
+### async function deleteUserData(type, key, property)
+**Purpose**: Delete object in Realtime Database via URL.
+
+**Parameters**:
+ - `type`: The directory where the key lies in.
+ - `key`: A generated unique key containing an object.
+ - `property` (optional): A property of an object.
+
+**Return**: Promise of the fetched object.
+
+**Call example:**
+
+```Javascript
+deleteUserData('users', '-NoDS0Ko_n6UyoWVUYLt', 'username')
+.then(data => console.log(data)) // console logs data
+.catch(error => console.log(error)) // console logs error
 
 ```
 
