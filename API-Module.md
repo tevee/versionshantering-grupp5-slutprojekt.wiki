@@ -66,6 +66,7 @@ deleteUserData('users', '-NoDS0Ko_n6UyoWVUYLt', 'username')
 
 ### async function putData(type, putObj, key, prop)
 **Purpose**: Override an object in Realtime Database via URL.
+
 **CAUTION**: PUT overrides while PATCH requests updates without overriding, do NOT use PUT request if you wish to update an object without overriding other certain properties.
 
 **Parameters**:
