@@ -16,8 +16,8 @@ The API Module handles GET, POST, DELETE and PUT requests with REST API [Realtim
 
 ```Javascript
 getUserData('users', '-NoDS0Ko_n6UyoWVUYLt')
-.then(data => console.log(data)) // console logs data
-.catch(error => console.log(error)) // console logs error
+ .then(data => console.log(data)) // console logs data
+ .catch(error => console.log(error)) // console logs error
 
 ```
 
@@ -36,8 +36,8 @@ getUserData('users', '-NoDS0Ko_n6UyoWVUYLt')
 
 ```Javascript
 postUserData('users', {username: 'potato', password: 'salad'})
-.then(data => console.log(data)) // console logs data, data has property name and a generated unique key as value.
-.catch(error => console.log(error)) // console logs error
+ .then(data => console.log(data)) // console logs data, data has property name and a generated unique key as value.
+ .catch(error => console.log(error)) // console logs error
 
 ```
 
@@ -57,9 +57,30 @@ postUserData('users', {username: 'potato', password: 'salad'})
 
 ```Javascript
 deleteUserData('users', '-NoDS0Ko_n6UyoWVUYLt', 'username')
-.then(data => console.log(data)) // console logs data
-.catch(error => console.log(error)) // console logs error
+ .then(data => console.log(data)) // console logs data
+ .catch(error => console.log(error)) // console logs error
 
 ```
 
 ***
+
+### async function putData(type, putObj, key, prop)
+**Purpose**: Override an object in Realtime Database via URL.
+**CAUTION**: PUT overrides while PATCH requests updates without overriding, do NOT use PUT request if you wish to update an object without overriding other certain properties.
+
+**Parameters**:
+ - `type`: The directory where the key lies in.
+ - `putObj`: An object with properties.
+ - `key`: A generated unique key containing an object.
+ - `prop` (optional): A property of an object.
+
+**Return**: Promise of the fetched object.
+
+**Call example:**
+
+```Javascript
+putData('users', {username: 'tomato', password: 'salad'}, '-NoDS0Ko_n6UyoWVUYLt', 'username')
+ .then(data => console.log(data)) // console logs data
+ .catch(error => console.log(error)) // console logs error
+
+```
