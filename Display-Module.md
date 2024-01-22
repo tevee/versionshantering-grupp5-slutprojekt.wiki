@@ -9,6 +9,8 @@ Display dynamically created elements such as sent message, delete button and lik
 ### date.js
 **timePostedDifference**
 
+***
+
 ## Functions
 
 ### displayLikedIcons(messages)
@@ -16,6 +18,8 @@ Display dynamically created elements such as sent message, delete button and lik
 
 **Parameters**:
 - `messages`: Fetched object with multiple generated unique key as properties.
+
+***
 
 ## Exported functions
 
