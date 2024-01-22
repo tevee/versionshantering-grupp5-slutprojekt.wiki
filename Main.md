@@ -46,27 +46,30 @@ scrollToTop, submitSound
 
 ## Event Listener
 
-scrollToTopEl.addEventListener('click',scrollToTop)
+### scrollToTopEl.addEventListener('click',scrollToTop)
+
 **Purpose**: Scroll to the top of the page on click.
 
 ***
 
-themeModeEl.addEventListener('change', handleDarkMode.change)
+### themeModeEl.addEventListener('change', handleDarkMode.change)
+
 **Purpose**: Switch between light and dark mode on change.
 
 ***
 
-navigationEl.addEventListener('click', event => {})
+### navigationEl.addEventListener('click', event => {})
+
 **Purpose**: Switch between Home, About and Contact tab on click. Also switches to hamburger icon on mobile view.
 
 ***
 
-navigationEl.addEventListener('click', autoHeightOnTextArea)
+### navigationEl.addEventListener('click', autoHeightOnTextArea)
 **Purpose**: Dynamically add height on textarea based on how many lines user add in textarea input.
 
 ***
 
-button.addEventListener('click', event => {})
+### button.addEventListener('click', event => {})
 - A button in a forEach loop on array popUpModalBtns.
 **Purpose**: Displays register or log in depending on which user clicks on.
 
@@ -75,37 +78,37 @@ button.addEventListener('click', event => {})
 
 ***
 
-window.addEventListener('click', event => {})
+### window.addEventListener('click', event => {})
 **Purpose**: Hides the form when everything else except the form is clicked.
 
 ***
 
-hamburgerMenu.addEventListener('click', (event)=>{})
+### hamburgerMenu.addEventListener('click', (event)=>{})
 **Purpose**: Displays navigation for mobile view when clicking on hamburger icon.
 
 ***
 
-createAccountFormEl.addEventListener('submit', event => {})
+### createAccountFormEl.addEventListener('submit', event => {})
 **Purpose**: Post created account to Realtime Database API
 
 ***
 
-logInFormEl.addEventListener('submit', event => {})
+### logInFormEl.addEventListener('submit', event => {})
 **Purpose**: Display logged in user interface and add cookie.
 
 ***
 
-logOutBtn.addEventListener('click', event => {})
+### logOutBtn.addEventListener('click', event => {})
 **Purpose**: Display guest interface and removes cookie.
 
 ***
 
-publishMessageFormEl.addEventListener('submit', event => {})
+### publishMessageFormEl.addEventListener('submit', event => {})
 **Purpose**: Post a message to Realtime Database API and display it in the DOM.
 
 ***
 
-messageBoardEl.addEventListener('click', event => {})
+### messageBoardEl.addEventListener('click', event => {})
 **Purpose**: Handles all event listeners in all message containers.
 
 **Delete button**: Logged in user can only delete its own messages.
