@@ -1,9 +1,9 @@
 # Overview
 The API Module handles GET, POST, DELETE and PUT requests with REST API [Realtime Database](https://firebase.google.com/docs/database/rest/start).
 
-# Exported Functions
+# Exported Async Functions
 
-### async function getUserData(type, key)
+### getUserData(type, key)
 **Purpose**: Get object data from Realtime Database via URL. URL contains type and key.
 
 **Parameters**:
@@ -23,7 +23,7 @@ getUserData('users', '-NoDS0Ko_n6UyoWVUYLt')
 
 ***
 
-### async function postUserData(type, postObj)
+### postUserData(type, postObj)
 **Purpose**: Post object to Realtime Database via URL.
 
 **Parameters**:
@@ -43,7 +43,7 @@ postUserData('users', {username: 'potato', password: 'salad'})
 
 ***
 
-### async function deleteUserData(type, key, property)
+### deleteUserData(type, key, property)
 **Purpose**: Delete object in Realtime Database via URL.
 
 **Parameters**:
@@ -64,7 +64,7 @@ deleteUserData('users', '-NoDS0Ko_n6UyoWVUYLt', 'username')
 
 ***
 
-### async function putData(type, putObj, key, prop)
+### putData(type, putObj, key, prop)
 **Purpose**: Override an object in Realtime Database via URL.
 
 **CAUTION**: PUT overrides while PATCH requests updates without overriding, do NOT use PUT request if you wish to update an object without overriding other certain properties.
