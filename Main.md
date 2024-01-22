@@ -71,9 +71,11 @@ scrollToTop, submitSound
 
 ### button.addEventListener('click', event => {})
 - A button in a forEach loop on array popUpModalBtns.
+
 **Purpose**: Displays register or log in depending on which user clicks on.
 
 - A button in a forEach loop on array closePopUpModalBtns.
+
 **Purpose**: Removes the closest parent form element of the clicked button.
 
 ***
