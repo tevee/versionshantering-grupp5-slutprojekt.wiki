@@ -1,5 +1,5 @@
 # Overview
-The Tabs module handles the tabs feature.
+The Navigation module handles the tabs feature.
 
 ## Exported Functions
 
