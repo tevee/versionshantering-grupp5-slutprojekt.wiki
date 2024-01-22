@@ -15,3 +15,35 @@ Handles all Event Listener on the DOM and displays all messages in Realtime Data
 - messageBoardEl = The element with id messageBoard
 - messageTextareaEl = The element with id message
 - scrollToTopEl = The element with id scrollToTop
+
+***
+
+## Imported functions
+
+### From Module api.js
+
+getUserData, postUserData, deleteUserData, putData
+
+### From Module display.js
+
+displayLoggedInUser, displayGuest, getAndDisplayExistingMessages, displayMessage, displayDeleteBtnForUser
+
+### From Module textarea.js
+
+autoHeightOnTextArea
+
+### From Module navigation.js
+
+handleTabClick
+
+### From Module thememode.js
+
+handleDarkMode
+
+### From Module tonGrupp3.js
+
+scrollToTop, submitSound
+
+***
+
+## 
