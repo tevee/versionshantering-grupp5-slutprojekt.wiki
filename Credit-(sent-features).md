@@ -9,3 +9,7 @@
 **Ton från grupp 3**: Ljud spelas upp när man skickar ett meddelande.
 
 ***
+
+**Kristoffer från grupp 4**: Update the timestamp on messages continually.
+
+***
