@@ -16,9 +16,9 @@ Set a contrast on text color based on the received background color
 ## Exported functions
 
 ### setContrast(hexColor)
-**Purpose**: Get either black or white text color based on the brightness of the converted rgb color.
+**Purpose**: Get either a darker or brighter text color based on the brightness of the converted rgb color.
 
 **Parameters**:
  - `hexColor`: A hex color.
 
-**Return**: A black or white text color in hex color.
+**Return**: A darker or brighter text color in hex color.
