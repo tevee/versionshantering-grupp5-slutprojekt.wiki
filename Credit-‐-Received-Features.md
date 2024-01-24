@@ -9,3 +9,11 @@
 **Kristoffer från grupp 4**: Update the timestamp on messages continually.
 
 ***
+
+**Amanda från grupp 2**: Popup modul efter man har registrerat ett konto eller loggat in.
+
+***
+
+**Anne-Lie från grupp 2**: Knapp som tar bort all ljud när man skickar ett meddelande. Knappen byter ikon beroende på om den är aktiverad eller inte.
+
+***
