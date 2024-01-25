@@ -1,0 +1,1 @@
+![mockup images](https://github.com/tevee/versionshantering-grupp5-slutprojekt/blob/main/images/mockup.jpg?raw=true)
