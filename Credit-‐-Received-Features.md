@@ -14,6 +14,10 @@
 
 ***
 
+**Amanda från grupp 2**: Ändra string url till länkbar url.
+
+***
+
 **Anne-Lie från grupp 2**: Knapp som tar bort all ljud när man skickar ett meddelande. Knappen byter ikon beroende på om den är aktiverad eller inte.
 
 ***
